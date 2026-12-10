@@ -13,7 +13,7 @@
 
 <br>
 
-<img src="./assets/readme/work.png" width="100%" alt="Work: chesen.dev, live, my portfolio built from zero with no template. A source-based knowledge graph, private. iMirror, just started, wireless iPhone screen mirroring for Windows 11.">
+<img src="./assets/readme/profile-work.png" width="100%" alt="Work: chesen.dev, live, my portfolio built from zero with no template. A source-based knowledge graph, private. iMirror, just started, wireless iPhone screen mirroring for Windows 11.">
 
 <p align="center">
   <a href="https://github.com/chesendev/chesen.dev">chesen.dev</a> ·
