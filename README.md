@@ -1,5 +1,5 @@
 <a href="https://chesen.dev">
-  <img src="./assets/readme/hero.png" width="100%" alt="Mehdi Osmanoğlu, Computer Science at Dokuz Eylül University. Building my backend foundations in public: C#/.NET at the core, aimed at fintech and AI integration. Stack: C# / .NET; TypeScript, Next.js, Tailwind; also Java, C++, Python, SQL.">
+  <img src="./assets/readme/hero.png" width="100%" alt="Mehdi Osmanoğlu, Computer Science at Dokuz Eylül University. Building my backend foundations in public: Java and Spring Boot at the core, aimed at fintech. Stack: Java, Spring Boot, PostgreSQL; TypeScript, Next.js, Tailwind; also C# / .NET, C++, Python, SQL.">
 </a>
 
 <p align="center">
