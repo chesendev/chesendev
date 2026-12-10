@@ -1,6 +1,8 @@
 <a href="https://chesen.dev">
-  <img src="./assets/readme/hero-java.png" width="100%" alt="Mehdi Osmanoğlu, Computer Science at Dokuz Eylül University. Building my backend foundations in public: Java and Spring Boot at the core, aimed at fintech. Stack: Java, Spring Boot, PostgreSQL; TypeScript, Next.js, Tailwind.">
+  <img src="./assets/readme/profile-hero.png" width="100%" alt="Mehdi Osmanoğlu, Computer Science at Dokuz Eylül University. Building my backend foundations in public: Java and Spring Boot at the core. Stack: Java, Spring Boot, PostgreSQL; TypeScript, Next.js, Tailwind.">
 </a>
+
+<p align="center">I build the things I need or enjoy myself, using AI, automation and agents.</p>
 
 <p align="center">
   <a href="https://chesen.dev">chesen.dev</a> ·
