@@ -1,5 +1,8 @@
 <a href="https://chesen.dev">
-  <img src="./assets/readme/profile-hero.png" width="100%" alt="Mehdi Osmanoğlu, Computer Science at Dokuz Eylül University. Building my backend foundations in public: Java and Spring Boot at the core. Stack: Java, Spring Boot, PostgreSQL; TypeScript, Next.js, Tailwind.">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/readme/glass-hero-dark.png">
+    <img src="./assets/readme/glass-hero-light.png" width="100%" alt="Mehdi Osmanoğlu, Computer Science at Dokuz Eylül University. Building my backend foundations in public: Java and Spring Boot at the core. Stack: Java, Spring Boot, PostgreSQL; TypeScript, Next.js, Tailwind.">
+  </picture>
 </a>
 
 <p align="center">I build the things I need or enjoy myself, using AI, automation and agents.</p>
@@ -13,7 +16,12 @@
 
 <br>
 
-<img src="./assets/readme/profile-work.png" width="100%" alt="Work: chesen.dev, live, my portfolio built from zero with no template. A source-based knowledge graph, private. iMirror, just started, wireless iPhone screen mirroring for Windows 11.">
+<p>
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/readme/glass-work-dark.png">
+    <img src="./assets/readme/glass-work-light.png" width="100%" alt="Work: chesen.dev, live, my portfolio built from zero with no template. A source-based knowledge graph, private. iMirror, just started, wireless iPhone screen mirroring for Windows 11.">
+  </picture>
+</p>
 
 <p align="center">
   <a href="https://github.com/chesendev/chesen.dev">chesen.dev</a> ·
