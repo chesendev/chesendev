@@ -19,7 +19,7 @@
 <p>
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="./assets/readme/glass-work-dark.png">
-    <img src="./assets/readme/glass-work-light.png" width="100%" alt="Work: chesen.dev, live, my portfolio built from zero with no template. A source-based knowledge graph, private. iMirror, just started, wireless iPhone screen mirroring for Windows 11.">
+    <img src="./assets/readme/glass-work-light.png" width="100%" alt="Work: chesen.dev, live, my portfolio built from zero with no template (Next.js, TypeScript, Tailwind). A private source-based knowledge graph where every record carries its source (ASP.NET, EF Core, PostgreSQL). iMirror, just started, wireless iPhone screen mirroring for Windows 11 (.NET 10, WPF, Direct3D 11).">
   </picture>
 </p>
 
